@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simple Hospital Management System</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f0f2f5;
+      margin: 0;
+      padding: 0;
+    }
+    header {
+      background: #007BFF;
+      color: white;
+      padding: 15px 20px;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    section {
+      max-width: 600px;
+      background: white;
+      margin: 20px auto;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 8px rgba(0,0,0,0.1);
+    }
+    h2 {
+      margin-top: 0;
+    }
+    label {
+      display: block;
+      margin: 10px 0 5px;
+    }
+    input, select, textarea {
+      width: 100%;
+      padding: 8px;
+      box-sizing: border-box;
+    }
+    button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      background: #007BFF;
+      border: none;
+      color: white;
+      font-weight: bold;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #0056b3;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 10px;
+    }
+    table, th, td {
+      border: 1px solid #ddd;
+    }
+    th, td {
+      padding: 8px;
+      text-align: left;
+    }
+    th {
+      background: #007BFF;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Hospital Management System</h1>
+  <nav>
+    <a href="#register">Register Patient</a>
+    <a href="#appointments">Book Appointment</a>
+    <a href="#patients">Patient List</a>
+  </nav>
+</header>
+
+<section id="register">
+  <h2>Patient Registration</h2>
+  <form>
+    <label for="patient-name">Full Name:</label>
+    <input type="text" id="patient-name" name="patient-name" required />
+
+    <label for="patient-age">Age:</label>
+    <input type="number" id="patient-age" name="patient-age" min="0" required />
+
+    <label for="patient-gender">Gender:</label>
+    <select id="patient-gender" name="patient-gender" required>
+      <option value="">Select</option>
+      <option>Male</option>
+      <option>Female</option>
+      <option>Other</option>
+    </select>
+
+    <label for="patient-contact">Contact Number:</label>
+    <input type="tel" id="patient-contact" name="patient-contact" required />
+
+    <label for="patient-address">Address:</label>
+    <textarea id="patient-address" name="patient-address" rows="3" required></textarea>
+
+    <button type="submit">Register</button>
+  </form>
+</section>
+
+<section id="appointments">
+  <h2>Book Appointment</h2>
+  <form>
+    <label for="appoint-patient-name">Patient Name:</label>
+    <input type="text" id="appoint-patient-name" name="appoint-patient-name" required />
+
+    <label for="appoint-date">Date:</label>
+    <input type="date" id="appoint-date" name="appoint-date" required />
+
+    <label for="appoint-time">Time:</label>
+    <input type="time" id="appoint-time" name="appoint-time" required />
+
+    <label for="appoint-doctor">Doctor:</label>
+    <select id="appoint-doctor" name="appoint-doctor" required>
+      <option value="">Select Doctor</option>
+      <option>Dr. Priyanka</option>
+      <option>Dr. Venkatesh</option>
+      <option>Dr. Likith</option>
+    </select>
+
+    <button type="submit">Book</button>
+  </form>
+</section>
+
+<section id="patients">
+  <h2>Patient List (Sample)</h2>
+  <table>
+    <thead>
+      <tr>
+        <th>Patient Name</th>
+        <th>Age</th>
+        <th>Gender</th>
+        <th>Contact</th>
+        <th>Address</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Jeevan</td>
+        <td>22</td>
+        <td>Male</td>
+        <td>9353470352</td>
+        <td>123 Banglore City</td>
+      </tr>
+      <tr>
+        <td>Bhairav</td>
+        <td>25</td>
+        <td>Male</td>
+        <td>8105862429</td>
+        <td>456 Turuvekere,Town</td>
+      </tr>
+    </tbody>
+  </table>
+</section>
+
+</body>
+</html>
